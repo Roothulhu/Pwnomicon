@@ -767,7 +767,7 @@ Table: flag2
 +----+----------------------------------------+
 | id | content                                |
 +----+----------------------------------------+
-| 1  | HTB{700_much_c0n6r475_0n_p057_r3qu357} |
+| 1  | HTB{...} |
 +----+----------------------------------------+
 
 [INFO] table 'testdb.flag2' dumped to CSV file '.../output/<target>/dump/testdb/flag2.csv'
@@ -782,7 +782,7 @@ Table: flag2
 | DBMS | MySQL ≥ 5.1 (MariaDB fork), Debian 10 / Apache 2.4.38 |
 | Injection types | boolean / error (EXTRACTVALUE) / time-based (SLEEP) / UNION (9 cols) |
 | Database | `testdb` |
-| **Flag** | `HTB{700_much_c0n6r475_0n_p057_r3qu357}` |
+| **Flag** | `HTB{...}` |
 
 > **TIP:** The stored session (`~/.local/share/sqlmap/output/<target>/`) lets steps 3–4 skip re-detection — each run resumes the injection points instantly.
 
