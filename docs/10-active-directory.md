@@ -841,7 +841,7 @@ flowchart TD
 <details>
 <summary><h4>Excercise</h4></summary>
 
-**While looking at inlanefreights public records; A flag can be seen. Find the flag and submit it. ( format == HTB{******} )**
+**While looking at inlanefreights public records; A flag can be seen. Find the flag and submit it. ( format == HTB{...} )**
 
 **Option 1: `dig`**
 
@@ -882,7 +882,7 @@ dig txt inlanefreight.com
 # ;inlanefreight.com.		IN	TXT
 
 # ;; ANSWER SECTION:
-# inlanefreight.com.	300	IN	TXT	"HTB{*********************}"
+# inlanefreight.com.	300	IN	TXT	"HTB{...}"
 
 # ;; Query time: 319 msec
 # ;; SERVER: 1.1.1.1#53(1.1.1.1) (UDP)
@@ -924,7 +924,7 @@ nslookup -type=txt inlanefreight.com
 # Address:	1.1.1.1#53
 
 # Non-authoritative answer:
-# inlanefreight.com	text = "HTB{*********************}"
+# inlanefreight.com	text = "HTB{...}"
 
 # Authoritative answers can be found from:
 ```
@@ -959,7 +959,7 @@ host -t txt inlanefreight.com
 ---
 
 ```bash
-# inlanefreight.com descriptive text "HTB{*********************}"
+# inlanefreight.com descriptive text "HTB{...}"
 ```
 
 </td>
